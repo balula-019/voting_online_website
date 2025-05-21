@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    border-box: none;
+    
+}
+body{
+    width: 100%;
+    object-fit: cover;
+    font-family: 'Times New Roman', Times, serif;
+   
+}
+nav{
+    /* border-box: none; */
+    overflow: hidden;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    /* right: 0; */
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    background-color: blue;
+
+}
+.logo{
+    font-size: 2rem;
+    width: 10%;
+    color: white;
+    font-weight: 800;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.links{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin: 10px 0px  ;
+    /* width: 35%; */
+    /* background: scroll; */
+    
+}
+.links a{
+    width: 35%;
+    color: white;
+    text-decoration: none;
+    margin: 2px 40px;
+    font-size: larger;
+    border-radius: 30px;
+    padding: 3px 25px 3px 25px;
+}
+.links a:hover{
+    background: green;
+}
+.box{
+    
+    flex-direction: column;
+    width: 98%;
+    /* margin: 0% 10%; */
+    display: grid;
+    /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+    grid-gap: 3px;
+    /* background-color: ; */
+    align-item: center;
+    justify-content: center;
+}
+.leader_card{
+    flex-direction: column;
+    /* background: white; */
+    width: 980px;
+    height: 2000px;
+    border-radius: 10px;
+    box-shadow:    4px 4px 10px rgba(0.2,0,0,0.4);
+    padding: 15px;
+    text-align: center;
+    overflow: hidden;
+    margin: 1px 9%;
+    height: 30vh;
+    /* the original width of card is 980px */
+
+}
+.leader_row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap:nowrap;
+    margin: 15px 1px;
+    padding: 0px 10px 0px 10px;
+}
+.leader_column{
+    /* justify-content: space-between; */
+    /* text-align: center; */
+    flex: 1;
+    /* margin: 3rem; */
+}
+.leader_column img{
+    text-align: left;
+    position: relative;
+    /* -ms-text-justify: auto; */
+    /* margin: 0rem 1rem 2rem 4rem; */
+    /* padding: 30px 2%; */
+    /* justify-items: end; */
+}
+.leader_column h2{
+    margin: 4px 0px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 300;
+}
+p{
+    margin-bottom: 52px
+}
+.wrapper button:hover{
+    /* background-color: b; */
+}
+button{
+justify-content: center;
+}
+button:hover{
+    background: skyblue;
+    transition: 1s;
+}
